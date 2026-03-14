@@ -904,6 +904,7 @@ PERLVAR(I, stashpad,    HV **)		/* for CopSTASH */
 PERLVARI(I, stashpadmax, PADOFFSET, 64)
 PERLVARI(I, stashpadix, PADOFFSET, 0)
 PERLVARI(I, env_mutex_depth, int, 0)     /* Emulate general semaphore */
+PERLVARI(I, veto_switch_non_tTHX_context, int, FALSE)
 #endif
 
 #ifdef USE_REENTRANT_API
