@@ -6539,6 +6539,7 @@ INIT({
 
 #  define PERL_REENTRANT_UNLOCK(name, mutex, counter)                       \
     STMT_START {                                                            \
+        CLANG_DIAG_IGNORE(-Wthread-safety)                                  \
         if (LIKELY(counter == 1)) {                                         \
             UNLESS_PERL_MEM_LOG(DEBUG_Lv(PerlIO_printf(Perl_debug_log,      \
                           "%s: %d: unlocking " name "; new lock depth=0\n", \
