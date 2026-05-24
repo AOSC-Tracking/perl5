@@ -371,6 +371,9 @@ manager will later use a regex to expand these into links.
 
 =item *
 
+Many potential threads-related race conditions have been fixed in the perl
+core and the two L<threads> and L<threads::shared> modules.
+
 XXX
 
 =back
